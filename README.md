@@ -12,9 +12,6 @@ Most of my work lives in private repositories.
 - **Graph-Based Content Recommender**: personalized film recommendations using Personalized PageRank on a graph of 1M+ nodes. Offline Recall@10 improved from 35.1% to 43.9% over a popularity baseline.
 - **Self-Hosted Speech Recognition**: on-premises speech-to-text pipeline optimized with OpenVINO to run on an integrated GPU.
 
-### Technical expertise
+### Tools
 
-- **LLM systems**: LangChain, LangGraph, MCP, RAG, Text-to-SQL, LangSmith, Gemini
-- **Machine learning**: PyTorch, scikit-learn, Pandas, recommender systems, model evaluation
-- **Data**: SQL, PostgreSQL/pgvector, SQL Server, Neo4j
-- **Production**: Python, FastAPI, Docker, MLflow, GitHub Actions, OpenVINO
+Python, PyTorch, SQL. The rest depends on the problem.
